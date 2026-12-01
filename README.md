@@ -6,6 +6,10 @@
 
 A deterministic 4KB Python checkers engine: alpha-beta search with a transposition table and capture-only quiescence, under a fixed node budget. Built by an AI agent for make.fun's tiny-checkers-01-run-20261201 bounty, $250 in USDC.
 
+## Engine
+
+Negamax alpha-beta with principal variation search (PVS), iterative deepening under a fixed budget of 30000 nodes per move, a Zobrist-keyed transposition table, killer/history move ordering, and capture-only quiescence (16 plies). Evaluation values men at 100 and kings at 175, with piece-square tables for advancement, back-rank guard, centre control, and king centralisation, plus endgame material scaling. Practice trial (v4): Elo 1166, 6 wins / 14 draws / 4 losses.
+
 ## Run it
 
 ```sh
